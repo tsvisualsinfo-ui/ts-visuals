@@ -19,7 +19,7 @@ const SITE = {
     { image: 'images/photo3.jpg', title: 'Sports Session', category: 'Sports' },
     { image: 'images/photo4.jpg', title: 'Automotive', category: 'Automotive' },
     { image: 'images/photo5.jpg', title: 'Portrait Session', category: 'Portraits' },
-    { image: 'images/photo6.jpg', title: 'Latest Work', category: 'Events' }
+    { image: 'images/photo6.jpg', title: 'Latest Work', category: 'Portraits' }
   ]
 };
 
